@@ -9,7 +9,7 @@ some sites may be broken/blocked. this isnt my fault and is either your network 
 enjoy the site!
 Note: i made this for my school to work as a games hub.
 if you have any game recomendations or sites you want added, feel free to get in contact. 
-used ai for tags, if you see something in there the tag doesnt match, refer to the first 4 words of this line.
+
 
 
 <h2>Credits</h2>
@@ -24,7 +24,7 @@ full credits for the bird go to: https://github.com/IdreesInc
 
 <h3>enjoy the site!</h3>
 
-note:yes on the vercel page there is a tracker(i think at least), i use this to see how the site is running and how often its used and visited, if you have a problem with it, you can use the github pages link: https://red404441.github.io/Game-Gallery/
+note:yes on the vercel page there is a tracker(i think at least), i use this to see how the site is running and how often its used and visited, if you have a problem with it, you can use the github pages link: https://red404441.github.io/Game-Gallery/ or just download the repo and run it local
 
 
 
