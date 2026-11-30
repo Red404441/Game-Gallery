@@ -19,8 +19,6 @@ Source: [https://catsystemcorp.bandcamp.com/album/palm-mall]
 Licensed under CC BY 4.0  
 https://creativecommons.org/licenses/by/4.0/
 
-little bird is: https://github.com/IdreesInc/Pocket-Bird?tab=readme-ov-file#your-own-website
-full credits for the bird go to: https://github.com/IdreesInc
 
 <h3>enjoy the site!</h3>
 
