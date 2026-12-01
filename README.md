@@ -24,6 +24,16 @@ https://creativecommons.org/licenses/by/4.0/
 
 note:yes on the vercel page there is a tracker(i think at least), i use this to see how the site is running and how often its used and visited, if you have a problem with it, you can use the github pages link: https://red404441.github.io/Game-Gallery/ or just download the repo and run it local
 
+<h3>Tags meanings</h3>
+.io games: Typical .io games
+Hubs: A website which is a huge collection of games, e.g Poki
+classics: Websites that are focused around old games, 
+fun: General game sites
+Retro/OS: Sites that run a mini os or sites that emulate/run retro games
+educational: educational/websites meant to look educational
+simulation: sim games e.g bitlife online
+unblocker: proxies
+
 
 
 
