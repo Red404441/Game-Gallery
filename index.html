@@ -1107,7 +1107,7 @@ const LINKS = [
   { name:"BitLife",              url:"https://bitlifeonline.io/home",          cat:"sim" },
   { name:"Fallen London",        url:"https://www.fallenlondon.com/",          cat:"sim" },
   { name:"Granblue Fantasy",     url:"https://granbluefantasy.jp/sp/en/",      cat:"sim" },
-  { name:"Startpage",            url:"https://startpage.com/",                cat:"proxy", added:"2026-02-25" },
+  { name:"Startpage",            url:"https://startpage.com/",                cat:"fun", added:"2026-02-25" },
    {name:"Garticphone", url:"https://garticphone.com/", cat:"fun", added:"2026-04-24"},
    {name:"Isle", url:"https://isle.pizza/", cat:"hub"},
 {name:"Q3", url:"https://q3.pieter.com/", cat:"hub"},
@@ -1143,7 +1143,6 @@ const CAT_LABELS = {
   retro:   'Retro / OS',
   edu:     'Education',
   sim:     'Simulation',
-  proxy:   'Unblocker',
   fav:     'Recommendations',
 };
 
@@ -1313,7 +1312,7 @@ function setupFeatured(){
     ? withDates.reduce((a,b) => new Date(a.added) > new Date(b.added) ? a : b)
     : LINKS[0];
 
-  const emojis = { io:'🕹️', hub:'🗂️', classic:'👾', fun:'🎉', retro:'💾', edu:'📚', sim:'🌍', proxy:'🔓' };
+  const emojis = { io:'🕹️', hub:'🗂️', classic:'👾', fun:'🎉', retro:'💾', edu:'📚', sim:'🌍', fav:'⭐' };
   $('featuredIcon').textContent = emojis[game.cat] || '🎮';
   $('featuredName').textContent = game.name;
   $('featuredHost').textContent = game.added
