@@ -33,6 +33,7 @@ Retro/OS: Sites that run a mini os or sites that emulate/run retro games
 educational: educational/websites meant to look educational
 simulation: sim games e.g bitlife online
 unblocker: proxies
+Recommendations: The games i recommend as they are high quality web games
 
 
 
